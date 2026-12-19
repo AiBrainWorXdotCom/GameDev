@@ -1,0 +1,6 @@
+{
+  "name": "Baja Horizon",
+  "description": "3D desert off-road rally racing game with custom 4-wheel raycast physics, golden-hour terrain, and ghost time trials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
